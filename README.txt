@@ -1,0 +1,12 @@
+CORREO:
+ljperfumes3@gmail.com
+ljperfumes123
+
+database:
+LJperfumes123!
+HwSJrXJy2JDSRdmY
+
+
+anon public key eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9tb29ldHVyd3F2a2J1bWhxdWR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYyMDE0NjAsImV4cCI6MjA5MTc3NzQ2MH0._x3qdieLca0enMehrpB2IWYR0_MveMbGOvaf1LQTxv0
+https://omooeturwqvkbumhqudu.supabase.co
+
